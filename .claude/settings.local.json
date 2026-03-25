@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/Users/suhoi/IdeaProjects/vfs-recon && ./gradlew build 2>&1)",
+      "Bash(cd /c/Users/suhoi/IdeaProjects/vfs-recon && gradle build 2>&1)",
+      "Bash(jar tf:*)",
+      "Bash(python3:*)",
+      "Bash(unzip:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:botproxy.com)",
+      "WebFetch(domain:www.lambdatest.com)",
+      "WebFetch(domain:playwright.dev)"
+    ]
+  }
+}

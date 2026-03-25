@@ -1,0 +1,7 @@
+.gradle/
+build/
+output/
+*.log
+.idea/
+*.iml
+gradle/wrapper/
